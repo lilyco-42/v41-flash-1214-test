@@ -6,6 +6,7 @@ DeepSeek V4.1-Flash-1214 Agent 能力测试仓库。
 
 - `README.md` — 本说明文件
 - `hello.sh` — 简单的测试脚本，输出环境与时间信息
+- `agent-research-2026-12-14.md` — AI Agent 调研报告（2026-12-14）
 
 ## 用途
 
