@@ -1,0 +1,18 @@
+# v41-flash-1214-test
+
+DeepSeek V4.1-Flash-1214 Agent 能力测试仓库。
+
+## 内容
+
+- `README.md` — 本说明文件
+- `hello.sh` — 简单的测试脚本，输出环境与时间信息
+
+## 用途
+
+由 OpenClaude（模型 `deepseek-v4-flash` / V4.1-Flash-1214）通过 `gh` CLI 自动创建并推送，用于测试长程任务执行与工具调用效果。
+
+## 运行
+
+```bash
+bash hello.sh
+```
